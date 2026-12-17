@@ -55,7 +55,7 @@ export default function Services() {
           <h1 className="text-4xl mb-4">Our Services</h1>
           <p className="text-stone max-w-2xl leading-relaxed">
             A full range of accounting and financial services designed for small
-            businesses and individuals across Port Moody and the Tri-Cities.
+            businesses and individuals across North Vancouver and the North Shore.
           </p>
         </div>
       </section>

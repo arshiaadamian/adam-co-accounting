@@ -24,7 +24,7 @@ export default function Footer() {
           </div>
           <p className="text-sm mt-2 text-mist leading-relaxed">
             Trusted financial guidance for small businesses and individuals in
-            Port Moody and the Tri-Cities.
+            North Vancouver and the North Shore.
           </p>
         </div>
 

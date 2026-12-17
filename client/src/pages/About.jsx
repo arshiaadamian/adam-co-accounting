@@ -35,7 +35,7 @@ export default function About() {
             Adam&amp;Co Accounting was founded in 2004 with a simple mission: bring the
             quality of a large accounting firm to small businesses and individuals who
             deserve the same level of care and expertise. Today we serve over 300 clients
-            across Port Moody and the Tri-Cities.
+            across British Columbia.
           </p>
           <p className="text-stone leading-relaxed">
             We believe good accounting is about more than numbers — it's about building a
@@ -54,7 +54,7 @@ export default function About() {
           <p className="text-stone/70 text-sm mb-4">Founder &amp; Principal Accountant</p>
           <p className="text-stone leading-relaxed mb-3">
             Hamidreza has over 20 years of experience in public and private accounting,
-            earning the CPA designation and a Bachelor's degree in Accounting. Before
+            and holds a Bachelor's degree in Accounting. Before
             founding Adam&amp;Co, Hamidreza led the small-business practice at a regional firm.
           </p>
           <p className="text-stone leading-relaxed">

@@ -114,8 +114,7 @@ marked as placeholders with comments.
 ### Contact details & office map
 Phone, email, address and hours live in the `CONTACT` object at the top of
 `client/src/components/ContactInfo.jsx`. The map is `client/src/components/OfficeMap.jsx`
-(a city-level Google Maps embed of Port Moody — swap `MAP_QUERY` for a street
-address when available).
+(a Google Maps embed pinned to the office address via `MAP_QUERY`).
 
 ### Colours & fonts
 The brand palette is defined once in `client/tailwind.config.js`. Headings use

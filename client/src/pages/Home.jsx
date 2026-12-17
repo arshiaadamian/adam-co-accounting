@@ -7,7 +7,6 @@ import ImagePlaceholder from '../components/ImagePlaceholder';
 const stats = [
   { value: '20+', label: 'Years in practice' },
   { value: '300+', label: 'Clients served' },
-  { value: 'CPA', label: 'Designated & led' },
 ];
 
 const highlights = [
@@ -41,7 +40,7 @@ export default function Home() {
       <section className="bg-ink border-b border-hairline-dark">
         <div className="container-page section grid gap-12 lg:grid-cols-2 lg:items-center">
           <div>
-            <p className="eyebrow text-clay-light mb-4">Adam&amp;Co Accounting · Port Moody, BC</p>
+            <p className="eyebrow text-clay-light mb-4">Adam&amp;Co Accounting · North Vancouver, BC</p>
             <h1 className="text-4xl md:text-5xl leading-tight mb-5 text-sand">
               Financial clarity.<br />Peace of mind.
             </h1>
@@ -65,7 +64,7 @@ export default function Home() {
 
       {/* ── Stat strip ── */}
       <section className="container-page py-10">
-        <dl className="grid grid-cols-3 gap-6 text-center">
+        <dl className="grid grid-cols-2 gap-6 text-center">
           {stats.map(s => (
             <div key={s.label}>
               <dt className="text-3xl font-medium text-ink">{s.value}</dt>

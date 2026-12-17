@@ -6,7 +6,7 @@ export const CONTACT = {
   email: 'info@adamaccounting.ca',
   phoneDisplay: '604 446-1482',
   phoneHref: 'tel:+16044461482',
-  addressLines: ['Port Moody, BC'],
+  addressLines: ['104 East 3rd Street', 'North Vancouver, BC V7L 1E6'],
   hours: 'Mon–Fri, 9:00am – 5:00pm', // PLACEHOLDER: update to real office hours
 };
 
