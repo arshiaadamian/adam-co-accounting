@@ -28,7 +28,7 @@ export default function ImagePlaceholder({
         alt={alt}
         loading="lazy"
         style={style}
-        className={`w-full object-cover rounded-2xl ${className}`}
+        className={`w-full object-cover rounded-2xl photo-warm ${className}`}
       />
     );
   }

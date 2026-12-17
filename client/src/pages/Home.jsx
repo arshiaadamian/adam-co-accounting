@@ -1,12 +1,14 @@
 import { Link } from 'react-router-dom';
 import Icon from '../components/Icon';
 import ImagePlaceholder from '../components/ImagePlaceholder';
+import CallLine from '../components/CallLine';
 
 // PLACEHOLDER: edit the copy in this file to match your firm's messaging.
 
 const stats = [
   { value: '20+', label: 'Years in practice' },
   { value: '300+', label: 'Clients served' },
+  { value: '30 min', label: 'Free first consultation' },
 ];
 
 const highlights = [
@@ -42,7 +44,7 @@ export default function Home() {
           <div>
             <p className="eyebrow text-clay-light mb-4">Adam&amp;Co Accounting · North Vancouver, BC</p>
             <h1 className="text-4xl md:text-5xl leading-tight mb-5 text-sand">
-              Financial clarity.<br />Peace of mind.
+              Financial clarity.<br /><em className="italic">Peace of mind.</em>
             </h1>
             <p className="text-lg text-mist mb-8 leading-relaxed max-w-xl">
               We help small businesses and individuals navigate taxes, bookkeeping,
@@ -63,12 +65,12 @@ export default function Home() {
       </section>
 
       {/* ── Stat strip ── */}
-      <section className="container-page py-10">
-        <dl className="grid grid-cols-2 gap-6 text-center">
+      <section className="container-page py-12">
+        <dl className="grid grid-cols-3 max-w-3xl mx-auto divide-x divide-hairline text-center">
           {stats.map(s => (
-            <div key={s.label}>
-              <dt className="text-3xl font-medium text-ink">{s.value}</dt>
-              <dd className="text-sm text-stone/70 mt-1">{s.label}</dd>
+            <div key={s.label} className="flex flex-col px-2">
+              <dt className="text-xs sm:text-sm text-stone/70 mt-1">{s.label}</dt>
+              <dd className="order-first font-serif text-2xl sm:text-4xl text-ink whitespace-nowrap">{s.value}</dd>
             </div>
           ))}
         </dl>
@@ -85,13 +87,11 @@ export default function Home() {
               precision, integrity, and personal attention to every engagement.
             </p>
           </div>
-          <div className="grid gap-6 md:grid-cols-3">
+          <div className="grid gap-10 md:grid-cols-3">
             {highlights.map(item => (
-              <div key={item.title} className="card p-6">
-                <div className="grid place-items-center w-12 h-12 rounded-xl bg-sand border border-hairline text-stone mb-4">
-                  <Icon name={item.icon} className="w-6 h-6" />
-                </div>
-                <h3 className="text-lg font-medium mb-2">{item.title}</h3>
+              <div key={item.title} className="border-t border-hairline pt-6">
+                <Icon name={item.icon} className="w-6 h-6 text-stone/80 mb-4" />
+                <h3 className="text-xl mb-2">{item.title}</h3>
                 <p className="text-sm text-stone leading-relaxed">{item.body}</p>
               </div>
             ))}
@@ -106,8 +106,9 @@ export default function Home() {
             <p className="eyebrow mb-3">What we do</p>
             <h2 className="text-3xl">Services for every stage</h2>
           </div>
-          <Link to="/services" className="text-clay font-medium hover:underline">
-            See all services →
+          <Link to="/services" className="group text-clay font-medium hover:underline underline-offset-4">
+            See all services{' '}
+            <span aria-hidden="true" className="inline-block transition-transform group-hover:translate-x-1">→</span>
           </Link>
         </div>
         <div className="grid gap-6 md:grid-cols-3">
@@ -149,6 +150,7 @@ export default function Home() {
           <h2 className="text-3xl text-sand mb-3">Ready to get started?</h2>
           <p className="text-mist mb-8">Book a free 30-minute consultation with our team.</p>
           <Link to="/contact" className="btn-on-dark">Contact us</Link>
+          <CallLine />
         </div>
       </section>
     </div>

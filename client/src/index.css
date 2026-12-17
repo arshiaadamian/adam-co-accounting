@@ -6,15 +6,39 @@
   html {
     scroll-behavior: smooth;
   }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+  }
 
   body {
     @apply bg-sand text-stone font-sans antialiased;
     font-weight: 400;
   }
 
+  /* A barely-there paper grain over the whole page, so the flat colours read
+     more like printed stock than a screen. Purely decorative. */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    z-index: 60;
+    pointer-events: none;
+    opacity: 0.05;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
   h1, h2, h3, h4 {
     @apply font-serif text-ink tracking-tight;
     font-weight: 400;
+    text-wrap: balance; /* no lonely last word on a heading */
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  ::selection {
+    background-color: rgb(196 115 90 / 0.28);
   }
 }
 
@@ -23,8 +47,8 @@
      Clay is the only interactive colour; flat, no shadow. */
   .btn {
     @apply inline-flex items-center justify-center gap-2 rounded-lg px-6 py-3
-           font-medium transition-colors focus:outline-none focus-visible:ring-2
-           focus-visible:ring-clay;
+           font-medium transition focus:outline-none focus-visible:ring-2
+           focus-visible:ring-clay active:translate-y-px;
   }
   .btn-primary {
     @apply btn bg-clay text-paper hover:bg-clay-light;
@@ -54,5 +78,10 @@
      On dark surfaces it may use text-clay-light (small accent text). */
   .eyebrow {
     @apply text-xs font-medium uppercase tracking-[0.18em] text-stone;
+  }
+
+  /* Warms stock photos slightly so cool blues sit with the clay/sand palette */
+  .photo-warm {
+    filter: saturate(0.85) sepia(0.12);
   }
 }

@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
-import Icon from '../components/Icon';
 import ImagePlaceholder from '../components/ImagePlaceholder';
+import CallLine from '../components/CallLine';
 
 // PLACEHOLDER: replace all text in this file with your firm's actual information.
 
@@ -67,15 +67,11 @@ export default function About() {
       {/* ── Values ── */}
       <section className="container-page section">
         <h2 className="text-2xl mb-8">Our Values</h2>
-        <div className="grid gap-6 sm:grid-cols-2">
+        <div className="grid gap-x-10 gap-y-8 sm:grid-cols-2">
           {values.map(v => (
-            <div key={v.label} className="flex gap-4">
-              <div className="grid place-items-center w-9 h-9 rounded-lg bg-sand border border-hairline text-stone shrink-0">
-                <Icon name="check" className="w-5 h-5" />
-              </div>
-              <p className="text-stone">
-                <span className="font-medium text-ink">{v.label}:</span> {v.description}
-              </p>
+            <div key={v.label} className="border-t border-hairline pt-5">
+              <h3 className="text-lg mb-1.5">{v.label}</h3>
+              <p className="text-stone leading-relaxed">{v.description}</p>
             </div>
           ))}
         </div>
@@ -86,6 +82,7 @@ export default function About() {
           <h2 className="text-3xl text-sand mb-3">Let's talk</h2>
           <p className="text-mist mb-8">We'd love to hear about your business.</p>
           <Link to="/contact" className="btn-on-dark">Contact us</Link>
+          <CallLine />
         </div>
       </section>
     </div>

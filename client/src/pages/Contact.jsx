@@ -64,12 +64,12 @@ export default function Contact() {
         {/* ── Form ── */}
         <div>
           {status === 'success' && (
-            <div className="mb-6 p-4 bg-green-50 border border-green-200 rounded-lg text-green-800">
+            <div className="mb-6 p-4 bg-paper border border-hairline rounded-lg text-ink">
               Thank you! Your message has been received. We'll be in touch soon.
             </div>
           )}
           {status === 'error' && (
-            <div className="mb-6 p-4 bg-red-50 border border-red-200 rounded-lg text-red-800">
+            <div className="mb-6 p-4 bg-paper border border-clay/40 rounded-lg text-clay">
               Something went wrong. Please try again or email us directly.
             </div>
           )}

@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import Icon from '../components/Icon';
+import CallLine from '../components/CallLine';
 
 // PLACEHOLDER: replace these services and descriptions with your firm's actual
 // offerings. Wording below uses Canadian terms (CRA, GST/HST, T4/T4A).
@@ -81,6 +82,7 @@ export default function Services() {
             Tell us about your situation and we'll point you in the right direction.
           </p>
           <Link to="/contact" className="btn-on-dark">Get in touch</Link>
+          <CallLine />
         </div>
       </section>
     </div>

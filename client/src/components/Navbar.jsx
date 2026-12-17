@@ -13,7 +13,7 @@ export default function Navbar() {
 
   const desktopLink = ({ isActive }) =>
     isActive
-      ? 'text-sand font-medium'
+      ? 'text-sand font-medium underline decoration-clay-light decoration-2 underline-offset-[7px]'
       : 'text-mist hover:text-sand transition-colors';
 
   return (
